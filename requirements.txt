@@ -1,0 +1,4 @@
+# Bibliotecas necessárias para o funcionamento do Chatbot
+
+requests
+mysql-connector-python  # A biblioteca que o 'mysql.connector' representa
